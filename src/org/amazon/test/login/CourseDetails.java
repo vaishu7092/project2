@@ -7,6 +7,7 @@ public class CourseDetails {
 System.out.println("Java course begins");
 System.out.println("practise helps u learn");
 System.out.println("learn conepts");
+System.out.println("prepare daily");
 	}
 public static void main(String[] args) {
 	
